@@ -21,7 +21,7 @@ Two deterministic ways to catch an agent making things up:
 ## Install
 
 ```bash
-git clone git@github.com:realMNohgee/groundtruth.git
+git clone git@github.com:realMNohgee/GroundTruth.git
 cd groundtruth
 python3 groundtruth.py --help        # no pip, no venv
 ```
