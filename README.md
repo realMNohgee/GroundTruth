@@ -1,4 +1,5 @@
 # GroundTruth 🎯
+![CI](https://github.com/realMNohgee/GroundTruth/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **A hallucination canary & grounding checker for AI agents.** Zero dependencies, pure Python stdlib. No LLM calls, no API keys, no network — just text and arithmetic, so it's free, fast, and reproducible in CI.
 
